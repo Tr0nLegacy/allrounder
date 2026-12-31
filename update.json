@@ -1,8 +1,8 @@
 {
- "serial": 1798722025,
- "versionCode": 13,
- "versionName": "1.8.1",
- "notes": "Bilder, Sprachnachrichten und Reaktionen bringen den Übersetzer nicht mehr durcheinander",
- "sha256": "e1ddee09532f0aceb3424b9243a494c897caae418b07d3b258aee91ced546d6a",
+ "serial": 1798722478,
+ "versionCode": 14,
+ "versionName": "1.8.2",
+ "notes": "Alle Messenger-Nachrichten werden jetzt erkannt, Zitate und Reaktionen sitzen richtig",
+ "sha256": "204a3d1d5c38c8669473b190da74719e48932e7404b967d0b83d95ca15a361cf",
  "config": {}
 }
