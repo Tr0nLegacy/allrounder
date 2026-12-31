@@ -1,8 +1,8 @@
 {
- "serial": 1798718391,
- "versionCode": 8,
- "versionName": "1.6",
- "notes": "Neues Aussehen: Sperrbildschirm mit Himmel, Kacheln auf der Startseite, Lampen zum Antippen",
- "sha256": "65f068040014c6f5480c9536b309c67f7e9d952f91dccee984aa2b3201c61734",
+ "serial": 1798720353,
+ "versionCode": 9,
+ "versionName": "1.6.1",
+ "notes": "Übersetzungen liegen genau über den Nachrichten, alle werden übersetzt, Fehler werden angezeigt",
+ "sha256": "d64f17535c751b2c5281d2ebb1d081674d4db7cc214f47d29eafbc012c314c5d",
  "config": {}
 }
