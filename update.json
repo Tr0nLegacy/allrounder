@@ -1,8 +1,8 @@
 {
- "serial": 1798721928,
- "versionCode": 12,
- "versionName": "1.8",
- "notes": "Übersetzungen laufen beim Scrollen mit, sitzen genau auf den Blasen, und abgelehnte Nachrichten halten andere nicht mehr auf",
- "sha256": "17bfce44bb71d1bb76cb42aa9e141656499975ba1d04cf65a29f26947844c996",
+ "serial": 1798722025,
+ "versionCode": 13,
+ "versionName": "1.8.1",
+ "notes": "Bilder, Sprachnachrichten und Reaktionen bringen den Übersetzer nicht mehr durcheinander",
+ "sha256": "e1ddee09532f0aceb3424b9243a494c897caae418b07d3b258aee91ced546d6a",
  "config": {}
 }
