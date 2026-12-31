@@ -1,8 +1,8 @@
 {
- "serial": 1798720353,
- "versionCode": 9,
- "versionName": "1.6.1",
- "notes": "Übersetzungen liegen genau über den Nachrichten, alle werden übersetzt, Fehler werden angezeigt",
- "sha256": "d64f17535c751b2c5281d2ebb1d081674d4db7cc214f47d29eafbc012c314c5d",
+ "serial": 1798720615,
+ "versionCode": 10,
+ "versionName": "1.7",
+ "notes": "Schreib Deutsch und tippe auf Senden, es geht auf Griechisch raus. Kleiner durchscheinender An/Aus-Schalter",
+ "sha256": "8118db2adb3c948cc3c467c0396346a32163052c6361561f37bd0c5e7e91fe79",
  "config": {}
 }
