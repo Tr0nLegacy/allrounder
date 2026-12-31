@@ -1,8 +1,8 @@
 {
- "serial": 1798726133,
- "versionCode": 15,
- "versionName": "1.9",
- "notes": "Übersetzen-Knopf beim Schreiben, Blasen verschwinden sofort beim Verlassen, nur noch Messenger",
- "sha256": "5282dd043be2fbde9fa0ee024c3c3d031a19801fda1f1cb538b00764cf605d4d",
+ "serial": 1798726409,
+ "versionCode": 16,
+ "versionName": "1.9.1",
+ "notes": "Blasen folgen dem Chat mit bis zu 120 Hertz",
+ "sha256": "c92e775987b3c840a703619f68f551a119f01abe3b76ca05ab768741b84e70b4",
  "config": {}
 }
