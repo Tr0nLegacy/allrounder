@@ -1,8 +1,8 @@
 {
- "serial": 1798717236,
- "versionCode": 7,
- "versionName": "1.5.1",
- "notes": "Test-Update: Die Update-Adresse ist jetzt fest eingetragen",
- "sha256": "06064903fdbea74fc6ba106e1279739646b8a43fb8d39216d1c7e073a7d4dfe8",
+ "serial": 1798718391,
+ "versionCode": 8,
+ "versionName": "1.6",
+ "notes": "Neues Aussehen: Sperrbildschirm mit Himmel, Kacheln auf der Startseite, Lampen zum Antippen",
+ "sha256": "65f068040014c6f5480c9536b309c67f7e9d952f91dccee984aa2b3201c61734",
  "config": {}
 }
