@@ -1,8 +1,8 @@
 {
- "serial": 1798720847,
- "versionCode": 11,
- "versionName": "1.7.1",
- "notes": "Schieber und Sprechblasen im Glas-Look",
- "sha256": "3cc4869ed1ddd197c7ab7f4b0e8d779976c9ae9c7569b177c37e21e3c2c0c1c0",
+ "serial": 1798721928,
+ "versionCode": 12,
+ "versionName": "1.8",
+ "notes": "Übersetzungen laufen beim Scrollen mit, sitzen genau auf den Blasen, und abgelehnte Nachrichten halten andere nicht mehr auf",
+ "sha256": "17bfce44bb71d1bb76cb42aa9e141656499975ba1d04cf65a29f26947844c996",
  "config": {}
 }
