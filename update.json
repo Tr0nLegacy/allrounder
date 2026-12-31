@@ -1,8 +1,8 @@
 {
- "serial": 1798722478,
- "versionCode": 14,
- "versionName": "1.8.2",
- "notes": "Alle Messenger-Nachrichten werden jetzt erkannt, Zitate und Reaktionen sitzen richtig",
- "sha256": "204a3d1d5c38c8669473b190da74719e48932e7404b967d0b83d95ca15a361cf",
+ "serial": 1798726133,
+ "versionCode": 15,
+ "versionName": "1.9",
+ "notes": "Übersetzen-Knopf beim Schreiben, Blasen verschwinden sofort beim Verlassen, nur noch Messenger",
+ "sha256": "5282dd043be2fbde9fa0ee024c3c3d031a19801fda1f1cb538b00764cf605d4d",
  "config": {}
 }
