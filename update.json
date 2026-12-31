@@ -1,8 +1,8 @@
 {
- "serial": 1798716462,
- "versionCode": 6,
- "versionName": "1.5",
- "notes": "Tab Finanzen mit eigener Sperre",
- "sha256": "48a315e4eeff7132ef14dac408ac316697875268f9737fa2a8b4949ecc3f91ed",
+ "serial": 1798717236,
+ "versionCode": 7,
+ "versionName": "1.5.1",
+ "notes": "Test-Update: Die Update-Adresse ist jetzt fest eingetragen",
+ "sha256": "06064903fdbea74fc6ba106e1279739646b8a43fb8d39216d1c7e073a7d4dfe8",
  "config": {}
 }
