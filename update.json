@@ -1,8 +1,8 @@
 {
- "serial": 1798720615,
- "versionCode": 10,
- "versionName": "1.7",
- "notes": "Schreib Deutsch und tippe auf Senden, es geht auf Griechisch raus. Kleiner durchscheinender An/Aus-Schalter",
- "sha256": "8118db2adb3c948cc3c467c0396346a32163052c6361561f37bd0c5e7e91fe79",
+ "serial": 1798720847,
+ "versionCode": 11,
+ "versionName": "1.7.1",
+ "notes": "Schieber und Sprechblasen im Glas-Look",
+ "sha256": "3cc4869ed1ddd197c7ab7f4b0e8d779976c9ae9c7569b177c37e21e3c2c0c1c0",
  "config": {}
 }
