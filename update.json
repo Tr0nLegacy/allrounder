@@ -1,8 +1,8 @@
 {
- "serial": 1798808400,
- "versionCode": 18,
- "versionName": "2.0",
- "notes": "Finanzen neu gestaltet: Monatsring, Konten mit Gesamtsumme, Verträge nach Rhythmus sortiert und bearbeitbar, Logos bekannter Marken",
- "sha256": "48a34d24da7abccd6833ec204a33abdd8ef3120b2bb3fca8515d7b789ac7b4be",
+ "serial": 1798809313,
+ "versionCode": 19,
+ "versionName": "2.1",
+ "notes": "Verträge zeigen jetzt auch regelmäßige Einnahmen wie Lohn, mit Summe je Rhythmus",
+ "sha256": "86d2407883d300bd9d386f2bc9cb27482157411e05ef749b2068e63bccc30cef",
  "config": {}
 }
