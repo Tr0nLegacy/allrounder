@@ -1,8 +1,8 @@
 {
- "serial": 1798726409,
- "versionCode": 16,
- "versionName": "1.9.1",
- "notes": "Blasen folgen dem Chat mit bis zu 120 Hertz",
- "sha256": "c92e775987b3c840a703619f68f551a119f01abe3b76ca05ab768741b84e70b4",
+ "serial": 1798806031,
+ "versionCode": 17,
+ "versionName": "1.9.2",
+ "notes": "Finanzen: genaue Fehlermeldung, wenn Enable Banking den Schlüssel ablehnt",
+ "sha256": "b1f3c20e6f7db8eee708478dbad6b9f5daa407f8f2c6e85824dd59556c484dd0",
  "config": {}
 }
