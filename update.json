@@ -1,8 +1,8 @@
 {
- "serial": 1798806031,
- "versionCode": 17,
- "versionName": "1.9.2",
- "notes": "Finanzen: genaue Fehlermeldung, wenn Enable Banking den Schlüssel ablehnt",
- "sha256": "b1f3c20e6f7db8eee708478dbad6b9f5daa407f8f2c6e85824dd59556c484dd0",
+ "serial": 1798808400,
+ "versionCode": 18,
+ "versionName": "2.0",
+ "notes": "Finanzen neu gestaltet: Monatsring, Konten mit Gesamtsumme, Verträge nach Rhythmus sortiert und bearbeitbar, Logos bekannter Marken",
+ "sha256": "48a34d24da7abccd6833ec204a33abdd8ef3120b2bb3fca8515d7b789ac7b4be",
  "config": {}
 }
