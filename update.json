@@ -1,8 +1,8 @@
 {
- "serial": 1798809313,
- "versionCode": 19,
- "versionName": "2.1",
- "notes": "Verträge zeigen jetzt auch regelmäßige Einnahmen wie Lohn, mit Summe je Rhythmus",
- "sha256": "86d2407883d300bd9d386f2bc9cb27482157411e05ef749b2068e63bccc30cef",
+ "serial": 1798810143,
+ "versionCode": 20,
+ "versionName": "2.2",
+ "notes": "Neues dunkles Design für Startseite und Sperrbilder. Fingerabdruck nur noch einmal, bis du die App verlässt",
+ "sha256": "9d9db2211e3801ad5d31b80c4b597820554288eb41272a0fbbf58a1325b1be78",
  "config": {}
 }
