@@ -1,8 +1,8 @@
 {
- "serial": 1798898836,
- "versionCode": 22,
- "versionName": "2.4",
- "notes": "Geheimmodus: Handy schütteln versteckt alle Zahlen in Finanzen",
- "sha256": "9af7c6523d55f29e022be6d95e36a0a74719ac37a07fa53999da14435887026a",
+ "serial": 1798899014,
+ "versionCode": 23,
+ "versionName": "2.4.1",
+ "notes": "Schütteln für den Geheimmodus reagiert jetzt viel leichter",
+ "sha256": "7cc45a254fd4c5707005c77310561068bcee65667112c86cf5003f2c34a57236",
  "config": {}
 }
