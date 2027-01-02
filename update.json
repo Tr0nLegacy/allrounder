@@ -1,8 +1,8 @@
 {
- "serial": 1798893432,
- "versionCode": 21,
- "versionName": "2.3",
- "notes": "Aktualisieren klappt jetzt öfter als viermal am Tag, Knopf oben in Finanzen, vorgemerkte Zahlungen in den Umsätzen",
- "sha256": "de659d5ebff08723cfad8ce76b3d18bf207f4a7838add9b6af3999362e876143",
+ "serial": 1798898836,
+ "versionCode": 22,
+ "versionName": "2.4",
+ "notes": "Geheimmodus: Handy schütteln versteckt alle Zahlen in Finanzen",
+ "sha256": "9af7c6523d55f29e022be6d95e36a0a74719ac37a07fa53999da14435887026a",
  "config": {}
 }
