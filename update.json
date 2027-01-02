@@ -1,8 +1,8 @@
 {
- "serial": 1798810143,
- "versionCode": 20,
- "versionName": "2.2",
- "notes": "Neues dunkles Design für Startseite und Sperrbilder. Fingerabdruck nur noch einmal, bis du die App verlässt",
- "sha256": "9d9db2211e3801ad5d31b80c4b597820554288eb41272a0fbbf58a1325b1be78",
+ "serial": 1798893432,
+ "versionCode": 21,
+ "versionName": "2.3",
+ "notes": "Aktualisieren klappt jetzt öfter als viermal am Tag, Knopf oben in Finanzen, vorgemerkte Zahlungen in den Umsätzen",
+ "sha256": "de659d5ebff08723cfad8ce76b3d18bf207f4a7838add9b6af3999362e876143",
  "config": {}
 }
